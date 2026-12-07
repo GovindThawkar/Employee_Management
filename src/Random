@@ -1,0 +1,11 @@
+Domain-Driven Design (DDD) is a software development methodology introduced by Eric Evans that focuses on modeling software to match a business domain’s logic and terminology, rather than centering on technical frameworks or database schemas. ⁠ It emphasizes deep collaboration between technical teams and domain experts to create a ubiquitous language that permeates the codebase, ensuring the software accurately reflects real-world business rules and behaviors. ⁠
+
+In Java, DDD is implemented using tactical patterns to structure the application around the core business logic:
+
+Entities: Objects defined by a unique identity and lifecycle (e.g., Customer, Order). ⁠
+Value Objects: Immutable objects defined by their attributes rather than identity (e.g., Money, Address). ⁠
+Aggregates: Clusters of domain objects treated as a single unit for data changes, anchored by an Aggregate Root. ⁠
+Repositories: Interfaces that abstract data retrieval, providing collection-like access to aggregates without exposing infrastructure details. ⁠
+Domain Services: Logic that does not naturally belong to a specific entity or value object. ⁠
+Bounded Contexts: Logical boundaries that define the scope within which a particular domain model is valid, often used to split complex systems into manageable microservices or modules. ⁠
+By keeping the domain model at the center of the architecture (often within a hexagonal or clean architecture), Java developers can build systems that are maintainable, scalable, and resilient to changing business requirements.
